@@ -1,0 +1,25 @@
+project_id: 92996713-ebd8-4dae-a798-e3e4b8882c90
+link_id: d3a253a0-b5fe-480a-a519-bab319c0dcf7
+device_id: 3c00ae5a-11c7-4cce-92b9-a917f7c64335
+server_url: http://localhost:8000
+mappings:
+  - local: "**/*.ipynb"
+    server: "project notebooks/"
+    direction: both
+  - local: "**/*.{csv,parquet,xlsx,xls,json,tsv,txt}"
+    server: "data/"
+    direction: both
+  - local: "{outputs,results,Outputs}/**"
+    server: "Outputs/"
+    direction: pull_only
+exclude:
+  - ".env"
+  - ".venv/**"
+  - "__pycache__/**"
+  - ".mrm/**"
+  - "**/.ipynb_checkpoints/**"
+  - "**/* (conflict *)*"
+  - "**/*~"
+  - "**/*.tmp"
+  - "**/.autosave/**"
+refresh_token: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJjOWEzNDYxNC05YTgyLTRmYzktYWMwMC1mYzY5NDJhMGQ5ZDEiLCJkZXZpY2VJZCI6IjNjMDBhZTVhLTExYzctNGNjZS05MmI5LWE5MTdmN2M2NDMzNSIsInRva2VuVHlwZSI6ImRldmljZV9yZWZyZXNoIiwiaWF0IjoxNzc5MzQ5MjczLCJleHAiOjE3ODE5NDEyNzMsImp0aSI6IjVkM2RiYmVjLWQ0MWQtNDU1My05ZTExLTIxZWQxNmNiNjg1ZCJ9.9Iy5WCUnlyIsReD095vd796dCEIBFbcNXHodvEMqLIA"
